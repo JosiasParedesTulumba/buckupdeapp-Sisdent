@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#F8F9FA"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".VerPacientesActivity">
+
+    <!-- 🔍 Campo de búsqueda por nombre o DNI -->
+    <EditText
+        android:id="@+id/etBuscar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Buscar por nombre o DNI"
+        android:drawableStart="@android:drawable/ic_menu_search"
+        android:padding="10dp"
+        android:background="@drawable/edittext_bg"
+        android:layout_marginBottom="10dp" />
+
+    <!-- 📅 Campo para seleccionar fecha -->
+    <EditText
+        android:id="@+id/etFecha"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Seleccionar fecha"
+        android:focusable="false"
+        android:drawableStart="@android:drawable/ic_menu_my_calendar"
+        android:padding="10dp"
+        android:background="@drawable/edittext_bg"
+        android:layout_marginBottom="10dp" />
+
+    <!-- 🔘 Botón de búsqueda -->
+    <Button
+        android:id="@+id/btnBuscar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Buscar Pacientes"
+        android:backgroundTint="#2196F3"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"
+        android:layout_marginBottom="15dp" />
+
+    <!-- 📋 Lista de pacientes -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="4dp"
+        android:padding="10dp"
+        android:backgroundTint="#FFFFFF">
+
+        <ListView
+            android:id="@+id/listPacientes"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:divider="#E0E0E0"
+            android:dividerHeight="1dp"
+            android:padding="5dp" />
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>

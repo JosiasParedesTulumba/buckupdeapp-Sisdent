@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/duena_dashboard_background"
+    tools:context=".DuenaDashboardActivity">
+
+    <!-- Título -->
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/owner_dashboard_title"
+        android:textColor="@color/duena_dashboard_title_text"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="40dp" />
+
+    <!-- Imagen / logo -->
+    <ImageView
+        android:id="@+id/imgLogo"
+        android:layout_width="90dp"
+        android:layout_height="90dp"
+        android:src="@drawable/ic_launcher_foreground"
+        app:layout_constraintTop_toBottomOf="@id/tvTitulo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp"
+        android:contentDescription="@string/logo_content_description" />
+
+    <!-- Botón: Ver Pacientes -->
+    <Button
+        android:id="@+id/btnVerPacientes"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/view_patients_button"
+        android:textSize="18sp"
+        android:backgroundTint="@color/duena_dashboard_button_pacientes"
+        app:layout_constraintTop_toBottomOf="@id/imgLogo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="40dp"
+        android:layout_marginHorizontal="40dp" />
+
+    <!-- Botón: Ver Citas -->
+    <Button
+        android:id="@+id/btnVerCitas"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/view_appointments_button"
+        android:textSize="18sp"
+        android:backgroundTint="@color/duena_dashboard_button_citas"
+        app:layout_constraintTop_toBottomOf="@id/btnVerPacientes"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp"
+        android:layout_marginHorizontal="40dp" />
+
+    <!-- Botón: Empleados -->
+    <Button
+        android:id="@+id/btnEmpleados"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/employees_button"
+        android:textSize="18sp"
+        android:backgroundTint="@color/duena_dashboard_button_empleados"
+        app:layout_constraintTop_toBottomOf="@id/btnVerCitas"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp"
+        android:layout_marginHorizontal="40dp" />
+
+    <!-- Botón: Reportes -->
+    <Button
+        android:id="@+id/btnReportes"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/reports_button"
+        android:textSize="18sp"
+        android:backgroundTint="@color/duena_dashboard_button_reportes"
+        app:layout_constraintTop_toBottomOf="@id/btnEmpleados"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp"
+        android:layout_marginHorizontal="40dp" />
+
+    <!-- Botón: Configuración -->
+    <Button
+        android:id="@+id/btnConfiguracion"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/settings_button"
+        android:textSize="18sp"
+        android:backgroundTint="@color/duena_dashboard_button_configuracion"
+        app:layout_constraintTop_toBottomOf="@id/btnReportes"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp"
+        android:layout_marginHorizontal="40dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

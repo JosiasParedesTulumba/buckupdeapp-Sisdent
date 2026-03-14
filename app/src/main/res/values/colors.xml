@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="colorPrimary">#B3E5FC</color> <!-- Azul claro -->
+    <color name="colorAccent">#F8BBD0</color> <!-- Rosado claro -->
+    <color name="colorWhite">#FFFFFF</color>
+    <color name="colorTextDark">#333333</color>
+    <color name="colorGrayLight">#E0E0E0</color>
+    <color name="colorBackground">#F8F9FA</color>
+    <color name="colorDivider">#E0E0E0</color>
+
+    <!-- Colores para la pantalla de Login -->
+    <color name="login_background">#EAF6FF</color>
+    <color name="login_title_text">#2D4059</color>
+    <color name="login_subtitle_text">#6C7A89</color>
+    <color name="login_edittext_text">#2C3E50</color>
+    <color name="login_edittext_hint">#B0B0B0</color>
+    <color name="login_button_background">#4D96FF</color>
+
+    <!-- Colores para la pantalla de Gestión de Citas -->
+    <color name="gestion_citas_background">#F9F9F9</color>
+    <color name="gestion_citas_title_text">#222222</color>
+    <color name="gestion_citas_spinner_tint">#6200EE</color>
+
+    <!-- Colores para el Admin Dashboard -->
+    <color name="admin_dashboard_spinner_tint_error">#E21313</color>
+
+    <!-- Colores para el Duena Dashboard -->
+    <color name="duena_dashboard_background">#FAFAFA</color>
+    <color name="duena_dashboard_title_text">#333333</color>
+    <color name="duena_dashboard_button_pacientes">#90CAF9</color>
+    <color name="duena_dashboard_button_citas">#A5D6A7</color>
+    <color name="duena_dashboard_button_empleados">#FFCC80</color>
+    <color name="duena_dashboard_button_reportes">#CE93D8</color>
+    <color name="duena_dashboard_button_configuracion">#B0BEC5</color>
+
+    <!-- Colores para la pantalla de Gestión de Pacientes -->
+    <color name="gestion_pacientes_background">#FAFAFA</color>
+    <color name="gestion_pacientes_title_text">#333333</color>
+    <color name="gestion_pacientes_search_text">#212121</color>
+
+    <!-- Colores para la pantalla de Configuración de la Dueña -->
+    <color name="configuracion_logout_button_background">#E53935</color>
+
+    <!-- Colores para la pantalla de Reportes de la Dueña -->
+    <color name="reportes_total_pacientes_text">#2196F3</color>
+    <color name="reportes_total_citas_text">#4CAF50</color>
+    <color name="reportes_citas_completadas_text">#009688</color>
+    <color name="reportes_chart_placeholder_background">#EEEEEE</color>
+    <color name="reportes_chart_placeholder_text">#9E9E9E</color>
+</resources>

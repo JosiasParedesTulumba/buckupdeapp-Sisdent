@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "733590273908",
+    "project_id": "sisdent-f9793",
+    "storage_bucket": "sisdent-f9793.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:733590273908:android:7e457b660019b4d62fb621",
+        "android_client_info": {
+          "package_name": "com.example.sisdent"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxXuULCrDe6NfVluXU0vJmdAwzNMm3a3o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

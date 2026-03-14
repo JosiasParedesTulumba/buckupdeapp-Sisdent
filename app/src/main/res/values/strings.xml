@@ -1,0 +1,94 @@
+<resources>
+    <string name="app_name">Sisdent</string>
+    <string name="title_sisdent">SISDENT</string>
+    <string name="welcome_subtitle">Gestión Odontológica Profesional</string> <!-- Título mejorado -->
+    <string name="hint_email">Correo electrónico</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="login_button_text">Iniciar sesión</string>
+    <string name="register_text">¿No tienes cuenta? Regístrate aquí</string>
+    <string name="reports_title">📊 Reportes Generales</string>
+    <string name="select_date_hint">Seleccionar fecha</string>
+    <string name="total_patients_label">👩‍⚕️ Total Pacientes:</string>
+    <string name="total_appointments_label">📅 Total Citas:</string>
+    <string name="completed_appointments_label">✅ Citas Completadas:</string>
+    <string name="chart_placeholder">📈 Aquí irá el gráfico (por sede o por estado)</string>
+    <string name="export_report_button">⬇️ Exportar Reporte a PDF</string>
+    <string name="admin_dashboard_title">Panel de Administradora</string>
+    <string name="assigned_headquarters_label">Sede asignada:</string>
+    <string name="assigned_headquarters_value">Guarmeí</string>
+    <string name="register_patient_title">Registrar Paciente (solo sede asignada)</string>
+    <string name="patient_name_hint">Nombre del paciente</string>
+    <string name="treatment_hint">Tratamiento</string>
+    <string name="register_patient_button">Registrar Paciente</string>
+    <string name="patients_of_the_day_title">Pacientes del día (Sede: %1$s)</string>
+    <string name="settings_title">⚙️ Configuración</string>
+    <string name="account_title">Cuenta</string>
+    <string name="notifications_enabled">Notificaciones activadas</string>
+    <string name="logout_button">Cerrar sesión</string>
+    <string name="dark_mode">Modo oscuro</string>
+    <string name="owner_dashboard_title">Panel Principal - Dueña</string>
+    <string name="logo_content_description">Logo de la Clínica</string>
+    <string name="view_patients_button">👩‍⚕️ Ver Pacientes</string>
+    <string name="view_appointments_button">📅 Ver Citas</string>
+    <string name="employees_button">👩‍💼 Empleados</string>
+    <string name="reports_button">📊 Reportes</string>
+    <string name="settings_button">⚙️ Configuración</string>
+
+    <string name="buscar_paciente_hint">Buscar por nombre o DNI</string>
+    <string name="seleccionar_fecha_hint">Seleccionar fecha</string>
+    <string name="citas_registradas_title">Citas Registradas</string>
+    <string name="buscar_paciente_cita_hint">Buscar paciente...</string>
+    <string name="buscar_content_description">Buscar</string>
+    <string name="gestion_pacientes_title">Pacientes Registrados</string>
+    <string name="gestion_pacientes_search_hint">Buscar paciente por nombre o DNI</string>
+    <string name="gestion_administradoras_title">Gestión de Administradoras</string>
+    <string name="registrar_nueva_administradora_title">Registrar Nueva Administradora</string>
+    <string name="nombre_completo_hint">Nombre completo</string>
+    <string name="registrar_administradora_button">Registrar Administradora</string>
+    <string name="administradoras_registradas_title">Administradoras Registradas</string>
+
+    <!-- Nuevos strings para el formulario de registro de paciente -->
+    <string name="dni_hint">DNI del paciente</string>
+    <string name="celular_hint">Número de celular</string>
+    <string name="referencias_hint">Referencias (opcional)</string>
+    <string name="monto_pagado_hint">Monto pagado (S/)</string>
+    <string name="hint_dni">DNI</string>
+
+    <string-array name="sedes_array">
+        <item>Seleccione Sede</item>
+        <item>Lima Norte</item>
+        <item>Lima Sur</item>
+        <item>San Miguel</item>
+    </string-array>
+
+    <string-array name="doctores_array">
+        <item>Seleccione Doctor</item>
+        <item>Dra. Ramos</item>
+        <item>Dr. Quispe</item>
+        <item>Dra. Torres</item>
+    </string-array>
+
+    <string-array name="metodos_pago_array">
+        <item>Seleccione Método de Pago</item>
+        <item>Efectivo</item>
+        <item>Tarjeta</item>
+        <item>Transferencia</item>
+        <item>Yape</item>
+        <item>Plin</item>
+    </string-array>
+
+    <string-array name="estados_pago_array">
+        <item>Seleccione Estado de Pago</item>
+        <item>Pagado</item>
+        <item>Pendiente</item>
+    </string-array>
+
+    <string-array name="tipos_pago_array">
+        <item>Seleccione Tipo de Pago</item>
+        <item>Contado</item>
+        <item>Cuotas</item>
+        <item>Partes</item>
+        <item>Gratis</item>
+    </string-array>
+
+</resources>
