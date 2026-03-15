@@ -11,6 +11,7 @@
     <string name="total_patients_label">👩‍⚕️ Total Pacientes:</string>
     <string name="total_appointments_label">📅 Total Citas:</string>
     <string name="completed_appointments_label">✅ Citas Completadas:</string>
+    <string name="total_income_label">💰 Ingresos Totales:</string>
     <string name="chart_placeholder">📈 Aquí irá el gráfico (por sede o por estado)</string>
     <string name="export_report_button">⬇️ Exportar Reporte a PDF</string>
     <string name="admin_dashboard_title">Panel de Administradora</string>
