@@ -7,7 +7,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/duena_dashboard_background"
-    tools:context=".DuenaDashboardActivity">
+    tools:context=".activityduenadashboard">
 
     <!-- Título -->
     <TextView

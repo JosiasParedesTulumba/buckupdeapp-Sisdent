@@ -79,10 +79,8 @@ public class MainActivity extends AppCompatActivity {
                         DocumentSnapshot document = task.getResult();
                         if (document != null && document.exists()) {
                             String rol = document.getString("rol");
-                            if ("dueña".equalsIgnoreCase(rol)) {
+                            if ("dueña".equalsIgnoreCase(rol) || "administradora".equalsIgnoreCase(rol)) {
                                 navigateTo(activityduenadashboard.class);
-                            } else if ("administradora".equalsIgnoreCase(rol)) {
-                                navigateTo(AdminDashboardActivity.class);
                             } else {
                                 // Rol no reconocido
                                 mAuth.signOut();
